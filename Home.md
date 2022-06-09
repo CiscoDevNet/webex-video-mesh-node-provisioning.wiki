@@ -6,6 +6,11 @@ Added validation for host credentials
 
 Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/1
 
+#### Action required from existing users:
+> git pull origin master
+
+> pip install -r requirements.txt
+
 <br /> 
 <br />
 
@@ -17,6 +22,9 @@ Summary:
 * Added validation to handle wrong internal/external network name
 * Added feature to accept FQDN for NTP
 * Changes to readme
+
+#### Action required from existing users:
+> git pull origin master
 
 <br /> 
 <br />
