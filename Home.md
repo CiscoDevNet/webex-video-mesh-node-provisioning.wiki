@@ -7,7 +7,7 @@ Added validation for host credentials
 Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/1
 
 Action required from existing users:
-> git pull origin master
+> git pull origin main
 
 > pip install -r requirements.txt
 
@@ -24,7 +24,7 @@ Summary:
 * Changes to readme
 
 Action required from existing users:
-> git pull origin master
+> git pull origin main
 
 <br /> 
 <br />
