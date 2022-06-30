@@ -1,5 +1,19 @@
 # **VERSIONING**  
 
+## **v1.1.0**  
+June 30, 2022   
+Introduced the Admin Password Change Script
+
+Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/2
+
+Action required from existing users:
+> git pull origin main
+
+> pip install -r requirements.txt
+
+<br /> 
+<br />
+
 ## **v1.0.2**  
 June 3, 2022   
 Added validation for host credentials
