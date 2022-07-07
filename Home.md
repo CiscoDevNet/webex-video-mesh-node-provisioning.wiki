@@ -1,5 +1,26 @@
 # **VERSIONING**  
 
+## **v1.2.0**  
+July 07, 2022   
+Introduced the following features:
+
+Summary:   
+* Multi DNS/NTP support
+* FQDN support for hostname.
+* External Network (dual IP) Configuration.
+* Password masking for all the password fields in the input files.
+* Masking the passwords in the log file.
+
+Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/3
+
+Action required from existing users:
+> git pull origin main
+
+> pip install -r requirements.txt
+
+<br /> 
+<br />
+
 ## **v1.1.0**  
 June 30, 2022   
 Introduced the Admin Password Change Script
