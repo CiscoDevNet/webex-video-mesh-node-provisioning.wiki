@@ -1,5 +1,20 @@
 # **VERSIONING**  
 
+## **v1.2.1**  
+July 13, 2022   
+
+Introduced feature to use either video mesh node IP or FQDN in the input file (input_password.csv) for changing the admin account password.
+
+Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/4
+
+Action required from existing users:
+> git pull origin main
+
+> pip install -r requirements.txt
+
+<br /> 
+<br />
+
 ## **v1.2.0**  
 July 07, 2022   
 Introduced the following features:
