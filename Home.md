@@ -1,5 +1,23 @@
 # **VERSIONING**  
 
+## **v1.3.0**  
+July 18, 2022   
+Introduced the following features:
+
+Summary:   
+* vCenter support
+* Node FQDN support for external IP configuration script input.
+
+Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/5
+
+Action required from existing users:
+> git pull origin main
+
+> pip install -r requirements.txt
+
+<br /> 
+<br />
+
 ## **v1.2.1**  
 July 13, 2022   
 
