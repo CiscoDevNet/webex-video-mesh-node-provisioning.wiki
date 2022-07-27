@@ -1,5 +1,23 @@
 # **VERSIONING**  
 
+## **v2.0.0**  
+July 27, 2022   
+Day 2 support
+
+Summary:   
+* Network configuration changes/ update feature
+* Maintenance mode feature
+
+Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/6
+
+Action required from existing users:
+> git pull origin main
+
+> pip install -r requirements.txt
+
+<br /> 
+<br />
+
 ## **v1.3.0**  
 July 18, 2022   
 Introduced the following features:
