@@ -1,5 +1,23 @@
 # **VERSIONING**  
 
+## **v3.0.0**  
+November 23, 2022   
+VMN certificate and CSR management process enhancements
+
+Summary:   
+* Feature to create CSR requests for multiple Video Mesh Nodes.
+* SAN field support for more than 1000 characters.
+* Feature to upload and install/re-install CA signed server certificates on multiple Video Mesh Nodes in a single go.
+
+Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/7
+
+Action required from existing users:
+> git pull origin main
+
+
+<br /> 
+<br />
+
 ## **v2.0.0**  
 July 27, 2022   
 Day 2 support
