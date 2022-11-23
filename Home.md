@@ -9,7 +9,7 @@ Summary:
 * SAN field support for more than 1000 characters.
 * Feature to upload and install/re-install CA signed server certificates on multiple Video Mesh Nodes in a single go.
 
-Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/7
+More details can be found in Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/7
 
 Action required from existing users:
 > git pull origin main
