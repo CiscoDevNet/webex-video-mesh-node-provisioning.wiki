@@ -1,5 +1,18 @@
 # **VERSIONING**  
 
+## **v3.0.1**  
+August 25, 2023   
+Removed the deprecated SmartConnectNoSSL
+
+More details can be found in Pull Request :- https://github.com/CiscoDevNet/webex-video-mesh-node-provisioning/pull/8
+
+Action required from existing users:
+1. Update the pyvmomi package
+> pip install pyvmomi -U
+
+2. Update the code
+> git pull origin main
+
 ## **v3.0.0**  
 November 23, 2022   
 VMN certificate and CSR management process enhancements
